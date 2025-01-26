@@ -1,18 +1,27 @@
-Spooky (“we” or “us” or “our”) respects the privacy of our users (“user” or “you”). This Privacy Policy explains how we collect, use, disclose and safeguard your information when you visit our mobile application. Please read this Privacy Policy carefully. IF YOU DO NOT AGREE WITH THE TERMS OF THIS PRIVACY POLICY, PLEASE DO NOT ACCESS THE APP. We reserve the right to make changes to this Privacy Policy at any time and for any reason. You are encouraged to periodically review this Privacy Policy to stay informed of updates. You will be deemed to have been made aware of, will be subject to, and will be deemed to have accepted the changes in any revised Privacy Policy by your continued use of the App after the date such revised Privacy Policy is posted.
+# Privacy Policy
 
-## Collections and use of your information
-### 1. We don’t collect personal data
-Personal Information includes your real name, address, email, telephone number, fax number, geographical location, the information you stored on your device, and the information to identify you or other individuals when you use applications, services, or websites.
-Since we do not collect Personal Information, we will not use your Personal Information in any way
+**StoryPad** ("we," "us," or "our") is committed to safeguarding the privacy of our users ("user" or "you"). This Privacy Policy outlines how we collect, use, disclose, and protect your information when you access our mobile application (“App”). Please review this Privacy Policy carefully. **If you do not agree with the terms of this Privacy Policy, please refrain from accessing or using the App.**  
 
-### 2. Google Permission
-The app may - If you choose to sign in with Google - access your google account basic information such as name, email, profile picture URL. We may also request your Google Drive account access permission to read and write only the folder that we have created from the Application.
-Exclude all stories data, any media uploaded in this fashion will be stored in your Google Drive account as public files.
+We reserve the right to modify this Privacy Policy at any time and for any reason. Users are encouraged to periodically review this Privacy Policy to stay informed about updates. By continuing to use the App after the revised Privacy Policy has been posted, you acknowledge and accept the changes and agree to be bound by the updated terms.  
 
-## Your consent
-By using our application, you consent to our privacy and policy.
+## Collection and Use of Your Information
 
-## Contact developer
-Juniorise<br>
-Phnom Penh, Cambodia<br>
-spooky@juniorise.com<br>
+### 1. No Collection of Personal Data
+We do not collect any personal information, which includes but is not limited to your real name, address, email address, telephone number, geographical location, or any data stored on your device that could be used to identify you or other individuals.  
+As we do not collect personal information, there is no use, storage, or sharing of such data in any capacity.  
+
+### 2. Google Permissions
+If you choose to sign in using your Google account, the App may access basic account information such as your name, email address, and profile picture URL.  
+Additionally, the App may request access to your Google Drive account to read and write data within a specific folder created by the App. This folder is exclusively for application-specific data storage, accessible only by you.  
+
+## Your Consent
+By using this App, you consent to the terms of this Privacy Policy.
+
+## Contact Information
+If you have any questions or concerns regarding this Privacy Policy, please contact us:  
+
+**Thea CHOEM**
+Phnom Penh, Cambodia  
+**Email:** [theacheng.g6@gmail.com](mailto:theacheng.g6@gmail.com)  
+
+---
