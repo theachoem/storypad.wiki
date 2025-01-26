@@ -14,6 +14,11 @@ As we do not collect personal information, there is no use, storage, or sharing 
 If you choose to sign in using your Google account, the App may access basic account information such as your name, email address, and profile picture URL.  
 Additionally, the App may request access to your Google Drive account to read and write data within a specific folder created by the App. This folder is exclusively for application-specific data storage, accessible only by you.  
 
+### 3. Google Analytics
+We utilize Google Analytics to collect and analyze aggregated data about how the App is used. This helps us better understand user behavior, improve functionality, and enhance your overall experience.
+
+Important Note: Only non-identifiable data is transmitted to Google Analytics. The information collected does not include personal data and cannot be used to identify you in any way.
+
 ## Your Consent
 By using this App, you consent to the terms of this Privacy Policy.
 
